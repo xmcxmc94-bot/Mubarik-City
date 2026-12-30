@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mubarik City — Open World</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="world"></canvas><canvas id="labels"></canvas>
+<div id="vignette"></div>
+<div id="hud" class="hidden">
+ <div class="topbar"><div class="brand">M<span> / </span>MUBARIK CITY</div><div id="weatherTag" class="glass"></div></div>
+ <div id="centerDot">·</div>
+ <div id="prompt"></div>
+ <div class="lower">
+  <div class="miniWrap"><canvas id="mini" width="220" height="220"></canvas><div id="location"></div></div>
+  <div id="missionHud"></div>
+  <div class="speedWrap"><div id="speed"></div><div id="gear"></div></div>
+ </div>
+ <div class="hotkeys">M MAP <span>·</span> V CAMERA <span>·</span> J MISSIONS <span>·</span> ESC PAUSE</div>
+</div>
+<div id="menu" class="screen">
+ <div class="menuContent" id="menuContent"></div>
+</div>
+<div id="mapScreen" class="screen hidden">
+ <div class="mapHeader"><div><div class="eyebrow">Navigation</div><h2>City atlas</h2></div><button id="closeMap">Close · M</button></div>
+ <div class="mapBody"><canvas id="atlas" width="760" height="760"></canvas><div class="mapLegend"><div class="eyebrow">Landmarks</div><div id="landmarks"></div><p>Click the map to set a waypoint.</p><button id="travel" disabled>Travel to landmark</button><button id="clearMark">Clear waypoint</button></div></div>
+</div>
+<div id="notice"></div>
+<div id="fallback" class="screen hidden"><div class="menuContent"><h1>Graphics unavailable</h1><p>Open this game in a recent Chrome or Edge browser with hardware acceleration enabled.</p></div></div>
+<script src="engine.js"></script>
+<script src="world.js"></script>
+<script src="vehicles.js"></script>
+<script src="audio.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
